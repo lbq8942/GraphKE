@@ -1,0 +1,29 @@
+{
+  "_default": {
+    "mu1": 100,
+    "mu2": 1,
+    "edit_modules": "layers.{}.gps_conv.conv.nn.down_proj",
+    "edit_layers": [
+      3,
+      4
+    ]
+  },
+  "PROTEINS": {
+    "mu1": 100,
+    "mu2": 1,
+    "edit_modules": "layers.{}.gps_conv.conv.nn.down_proj",
+    "edit_layers": [
+      3,
+      4
+    ]
+  },
+  "TRIANGLES": {
+    "mu1": 10,
+    "mu2": 0.1,
+    "edit_modules": "layers.{}.gps_conv.conv.nn.down_proj",
+    "edit_layers": [
+      7,
+      8
+    ]
+  }
+}
